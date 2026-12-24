@@ -15,8 +15,8 @@ original image, while a wrong password or modified data is rejected.
 ## Contents
 
 - **ChiperPix Flutter application** — the ChiperPix mobile application,
-  built with Flutter. Its code is in this repository (`lib/`, `android/`,
-  `ios/`, `assets/`).
+  built with Flutter. Its code is in the `ChiperPix Application` folder in this repository
+  .
 - **Python Code** — the web version of the image encryptor (Flask), in the
   `Python Code` folder.
 
@@ -24,11 +24,11 @@ original image, while a wrong password or modified data is rejected.
 
 | Splash | Encrypt | Encryption Result |
 | --- | --- | --- |
-| ![Splash](docs/screenshots/splash.png) | ![Encrypt](docs/screenshots/encrypt.png) | ![Encryption Result](docs/screenshots/encryption_result.png) |
+| ![Splash](ChiperPix%20Application/docs/screenshots/splash.png) | ![Encrypt](ChiperPix%20Application/docs/screenshots/encrypt.png) | ![Encryption Result](ChiperPix%20Application/docs/screenshots/encryption_result.png) |
 
 | Decrypt | Decryption Result |
 | --- | --- |
-| ![Decrypt](docs/screenshots/decrypt.png) | ![Decryption Result](docs/screenshots/decryption_result.png) |
+| ![Decrypt](ChiperPix%20Application/docs/screenshots/decrypt.png) | ![Decryption Result](ChiperPix%20Application/docs/screenshots/decryption_result.png) |
 
 ## How to Run
 
